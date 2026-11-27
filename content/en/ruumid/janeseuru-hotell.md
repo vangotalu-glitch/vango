@@ -17,6 +17,9 @@ animations:
   - "img/uploads/2020-04-lotos-bottom.png"
   - "img/uploads/2020-04-lotos-pollen.png"
 capacity: "Sleeps: One double bed."
+website:
+  url: "https://rabbithole.vango.ee/"
+  label: "Rabbit Hole Hotel website"
 ---
 
 hides inside a hill in the corner of Wonderland. During the wedding, the young couple loves to make a nest here, but it’s nice to celebrate being alone here at any time. In addition to the hotel room, you have your own kitchen and sauna.

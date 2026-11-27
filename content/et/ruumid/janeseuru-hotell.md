@@ -17,6 +17,9 @@ animations:
   - "img/uploads/2020-04-lotos-bottom.png"
   - "img/uploads/2020-04-lotos-pollen.png"
 capacity: "Majutab: kahekohaline voodi"
+website:
+  url: "https://rabbithole.vango.ee/et/"
+  label: "Jäneseuru koduleht"
 ---
 
 peidab end Imedemaa nurgas künka sees. Pulmade ajal armastab noorpaar siia endale pesa teha, aga siin on igal ajal mõnus tähistada kahekesi olemist. Lisaks hotellitoale on teie päralt oma köök ja saun.

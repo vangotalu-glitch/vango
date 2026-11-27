@@ -736,6 +736,7 @@ main {
 .room-page__body .fact {
   font-weight: 400; color: var(--heading);
 }
+.room-page__site { margin-top: 1.4em; }
 /* Same trick as the one-pager: the name and the opening sentence are one
    run of text, because the sentence was written without a subject. */
 .room-page__lead-in {
