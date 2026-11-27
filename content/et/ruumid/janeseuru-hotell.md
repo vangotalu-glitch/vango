@@ -10,7 +10,7 @@ gallery:
   - "img/uploads/2015-01-rabbithole_out-scaled.jpg"
   - "img/uploads/2023-11-rabbithole_roof_winter_vango-scaled.jpg"
   - "img/uploads/2015-01-rabbithole_toaaken-scaled.jpg"
-  - "img/uploads/2015-01-rabbithole_voodi-scaled.jpg"
+  - "img/uploads/2026-11-rabbithole_voodi.jpg"
 animations:
   - "img/uploads/2020-04-lotos-body.png"
   - "img/uploads/2020-04-lotos-top.png"
